@@ -1,4 +1,5 @@
-:root{--bg:#0d1117;--panel:#141a22;--line:#242d38;--text:#e6edf3;--muted:#93a1b1;--accent:#4cc38a}
+@import url('https://fonts.googleapis.com/css2?family=Righteous&family=Work+Sans:wght@300;400;600;800&display=swap');
+:root{--bg:#1e2326;--panel:#252A2E;--line:#343b41;--text:#fff;--muted:#b4bcc4;--accent:#1e4de6}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}
@@ -16,7 +17,7 @@ h3{margin-bottom:8px}
 .hero p{max-width:620px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .btn{padding:10px 20px;border:1px solid var(--line);border-radius:6px;color:var(--text)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:#08130d;font-weight:600}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .grid{display:grid;gap:20px}
 .four{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
 .two{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
@@ -30,3 +31,5 @@ h3{margin-bottom:8px}
 .tags li{font-size:.75rem;border:1px solid var(--line);border-radius:4px;padding:2px 8px}
 .demos{display:flex;flex-wrap:wrap;gap:12px 24px;list-style:none;margin-top:16px}
 footer{text-align:center;padding:24px;color:var(--muted)}
+body{font-family:'Work Sans',sans-serif}
+h1,h2,.logo{font-family:'Righteous',sans-serif}
