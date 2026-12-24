@@ -20,7 +20,7 @@ const FEATURED = [
 ];
 
 const OTHERS = [
-  { title: "Los archivos del cazador", desc: "RAG 100% local sobre la saga Monster Hunter, con API propia.", tags: ["PostgreSQL", "Docker", "Ollama"] },
+  { title: "Los archivos del cazador", cover: "cazador.png", desc: "RAG 100% local sobre la saga Monster Hunter, con API propia.", tags: ["PostgreSQL", "Docker", "Ollama"] },
   { title: "TaskFlow", desc: "Gestor de tareas full-stack con CRUD y autenticación.", tags: ["Node.js", "PostgreSQL", "JWT"] },
   { title: "Meridian", desc: "Explorador de países con búsqueda y filtros.", tags: ["React", "Vite"], repo: "https://github.com/JaylooxJeffy/meridian" },
   { title: "GitHub Dashboard", desc: "Perfil, repositorios por estrellas y lenguajes.", tags: ["React", "GitHub API"] },
