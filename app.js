@@ -41,10 +41,10 @@ window.onscroll = function(){
 } 
 
 document.querySelector('.col button').addEventListener('click', function() {
-    var nombre = document.querySelector('.col input[placeholder="Tú Nombre"]').value;
-    var telefono = document.querySelector('.col input[placeholder="Número telefónico"]').value;
-    var correo = document.querySelector('.col input[placeholder="Dirección de correo"]').value;
-    var tema = document.querySelector('.col input[placeholder="Tema"]').value;
+    var nombre = document.querySelector('.col input:nth-of-type(1)').value;
+    var telefono = document.querySelector('.col input:nth-of-type(2)').value;
+    var correo = document.querySelector('.col input:nth-of-type(3)').value;
+    var tema = document.querySelector('.col input:nth-of-type(4)').value;
     var mensaje = document.querySelector('.col textarea').value;
 
     var mailtoLink = 'mailto:jeffersonrosales2014@gmail.com' + 
